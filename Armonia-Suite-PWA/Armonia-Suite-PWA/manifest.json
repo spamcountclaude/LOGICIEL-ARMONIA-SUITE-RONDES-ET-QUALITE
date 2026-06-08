@@ -1,0 +1,22 @@
+{
+  "name": "ARMONIA Suite Rondes & Qualité",
+  "short_name": "Armonia Suite",
+  "description": "Suite Armonia : Contrôle Qualité des prestations et RONDE d'inspection. Application hors-ligne.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": ".",
+  "scope": "./",
+  "id": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#204E5F",
+  "theme_color": "#204E5F",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192-maskable.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

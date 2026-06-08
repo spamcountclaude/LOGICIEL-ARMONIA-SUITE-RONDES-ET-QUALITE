@@ -1,0 +1,79 @@
+═══════════════════════════════════════════════════════════════
+  ARMONIA Suite Rondes & Qualité — Application PWA (Android / iOS)
+═══════════════════════════════════════════════════════════════
+
+Ce dossier est une application web installable (PWA) prête à publier.
+Une fois installée, elle s'ouvre comme une vraie application, fonctionne
+HORS-LIGNE, et regroupe vos deux outils (Contrôle Qualité + RONDE).
+
+
+───────────────────────────────────────────────────────────────
+1) CONTENU DU DOSSIER
+───────────────────────────────────────────────────────────────
+  index.html ........... l'application (les 2 outils sont embarqués dedans)
+  manifest.json ........ carte d'identité de l'app (nom, icônes, couleurs)
+  sw.js ................ service worker = moteur du mode hors-ligne
+  netlify.toml ......... réglages d'hébergement Netlify
+  icons/ ............... icônes Armonia (Android, iOS, favicon)
+  LISEZ-MOI.txt ........ ce fichier
+
+
+───────────────────────────────────────────────────────────────
+2) PUBLIER SUR NETLIFY (le plus simple : glisser-déposer)
+───────────────────────────────────────────────────────────────
+  a. Allez sur https://app.netlify.com (créez un compte gratuit si besoin).
+  b. Cliquez sur l'onglet « Sites » / « Add new site » → « Deploy manually ».
+  c. Faites glisser CE DOSSIER COMPLET (décompressé) dans la zone prévue.
+     → Important : déposez le DOSSIER, pas seulement index.html, pour que
+       les icônes et le service worker soient bien publiés.
+  d. Netlify vous donne une adresse du type :
+       https://nom-aleatoire.netlify.app
+     C'est l'adresse de votre application. Vous pourrez la renommer dans
+     « Site settings » → « Change site name ».
+
+  Astuce mise à jour : pour publier une nouvelle version, redéposez simplement
+  le dossier au même endroit (« Deploys » → glisser-déposer).
+
+
+───────────────────────────────────────────────────────────────
+3) INSTALLER SUR LE TÉLÉPHONE
+───────────────────────────────────────────────────────────────
+  ANDROID (Chrome) :
+    - Ouvrez l'adresse Netlify dans Chrome.
+    - Une bannière « Installer l'application » apparaît généralement.
+    - Sinon : menu ⋮ (en haut à droite) → « Installer l'application »
+      ou « Ajouter à l'écran d'accueil ».
+    - L'icône Armonia apparaît sur l'écran d'accueil.
+
+  iPHONE / iPAD (Safari — obligatoire, pas Chrome) :
+    - Ouvrez l'adresse Netlify dans SAFARI.
+    - Touchez le bouton Partager (le carré avec une flèche vers le haut).
+    - Choisissez « Sur l'écran d'accueil ».
+    - Touchez « Ajouter ». L'icône Armonia apparaît sur l'écran d'accueil.
+
+
+───────────────────────────────────────────────────────────────
+4) MODE HORS-LIGNE
+───────────────────────────────────────────────────────────────
+  Au premier lancement (connecté), l'app se met en cache automatiquement.
+  Ensuite, elle fonctionne SANS connexion : idéal sur le terrain.
+  Les données saisies restent stockées dans le téléphone (localStorage),
+  séparément pour chaque outil.
+
+
+───────────────────────────────────────────────────────────────
+5) METTRE À JOUR L'APPLICATION PLUS TARD
+───────────────────────────────────────────────────────────────
+  Si vous modifiez l'application :
+    - Ouvrez sw.js et changez la ligne :
+        const CACHE_VERSION = 'armonia-suite-v1';
+      en 'armonia-suite-v2', puis 'v3', etc. à chaque nouvelle version.
+    - Republiez le dossier sur Netlify.
+  Ce changement de numéro force les téléphones à recharger la nouvelle
+  version au lieu de garder l'ancienne en cache.
+
+
+───────────────────────────────────────────────────────────────
+  Couleurs Armonia : pétrole #204E5F · turquoise #7EDBCD
+                     corail #FF796C · or #FFB358
+═══════════════════════════════════════════════════════════════
